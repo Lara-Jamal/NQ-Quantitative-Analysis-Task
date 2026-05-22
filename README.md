@@ -37,7 +37,7 @@ pip install pandas numpy matplotlib statsmodels
 - `NQ_15min.csv`
 - `1min.csv`
 
-3. افتح ملف الـ Jupyter Notebook المسمى `DS_Task_2025.ipynb`.
+3. افتح ملف الـ Jupyter Notebook المسمى `DS_Task.ipynb`.
 4. قم بتشغيل الخلايا (Cells) الخمس بالتسلسل من الأعلى إلى الأسفل؛ حيث تعتمد كل مرحلة على مخرجات المرحلة التي تسبقها تلقائياً.
 
 ---
